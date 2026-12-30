@@ -15,6 +15,13 @@
         <br>
       </td>
     </tr>
+	 <tr>
+      <td style="text-align:center; padding: 10px; width: 100%;">
+        <img src="https://raw.githubusercontent.com/JXUFEAI/JXUFEAI.github.io/main/activitiesphotos/groupmeeting2.jpg" 
+             style="width: 800px; height: 600px; max-width: 100%; height: auto;">
+        <br>
+      </td>
+    </tr>
   </table>
 </div>
 
